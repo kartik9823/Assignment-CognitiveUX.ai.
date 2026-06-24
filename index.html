@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exclusive Privileges | Credit Card Perks</title>
+  <!-- Google Fonts for premium typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+<body>
+
+  <!-- App Header with Tab Navigation -->
+  <header class="app-header">
+    <div class="header-container">
+      <div class="logo">
+        <span class="logo-accent">PRIME</span>PERKS
+      </div>
+      <nav class="nav-tabs">
+        <button class="tab-btn active" data-tab="privileges" id="tab-btn-privileges">Privileges</button>
+        <button class="tab-btn" data-tab="video-hub" id="tab-btn-video-hub">Video Hub</button>
+        <button class="tab-btn" data-tab="lead-capture" id="tab-btn-lead-capture">Lead Player</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main section wrapper -->
+  <main class="page-wrapper">
+
+    <!-- Tab 1: Privilege Cards Section -->
+    <div class="tab-content active" id="tab-privileges-content">
+      <section class="privileges-section" id="privileges-sec">
+        <!-- Section Heading -->
+        <h2 class="section-title">Exclusive Privileges</h2>
+
+        <!-- 3D Carousel Main Container -->
+        <div class="carousel-container" id="privileges-carousel">
+          
+          <!-- Navigation Buttons -->
+          <button class="nav-btn prev-btn" id="btn-prev" aria-label="Previous Privilege">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+
+          <!-- Carousel viewport for perspective and track -->
+          <div class="carousel-viewport">
+            <div class="carousel-track" id="card-track">
+
+              <!-- Card 1: MakeMyTrip -->
+              <div class="carousel-card" data-index="0">
+                <div class="card-inner">
+                  <div class="card-bg-pattern"></div>
+                  <div class="card-content">
+                    <span class="card-prefix">Get</span>
+                    <h3 class="card-title">FLIGHT VOUCHER</h3>
+                    <span class="card-subtitle">with up to</span>
+                    <div class="card-amount">₹2,000/- off*</div>
+                    <div class="card-logo-container">
+                      <img src="./mmt.webp" alt="MakeMyTrip Logo" class="card-logo mmt-logo">
+                    </div>
+                    <span class="card-legal">*available on selected routes</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 2: BookMyShow -->
+              <div class="carousel-card" data-index="1">
+                <div class="card-inner">
+                  <div class="card-bg-pattern"></div>
+                  <div class="card-content">
+                    <span class="card-prefix">ENJOY BENEFITS</span>
+                    <h3 class="card-title text-orange">worth up to</h3>
+                    <span class="card-subtitle">₹500/- off*</span>
+                    <div class="card-amount">on your tickets.</div>
+                    <div class="card-logo-container">
+                      <img src="./bookmyshow.webp" alt="BookMyShow Logo" class="card-logo bms-logo">
+                    </div>
+                    <span class="card-legal">*available on selected cards</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 3: Goibibo -->
+              <div class="carousel-card" data-index="2">
+                <div class="card-inner">
+                  <div class="card-bg-pattern"></div>
+                  <div class="card-content">
+                    <span class="card-prefix">Get</span>
+                    <h3 class="card-title">HOTEL SAVINGS</h3>
+                    <span class="card-subtitle">worth up to</span>
+                    <div class="card-amount">₹1,500/- off*</div>
+                    <div class="card-logo-container">
+                      <img src="./goibibo.webp" alt="Goibibo Logo" class="card-logo go-logo">
+                    </div>
+                    <span class="card-legal">*on minimum booking of ₹5,000</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 4: Ixigo -->
+              <div class="carousel-card" data-index="3">
+                <div class="card-inner">
+                  <div class="card-bg-pattern"></div>
+                  <div class="card-content">
+                    <span class="card-prefix">Get</span>
+                    <h3 class="card-title">TRAVEL VOUCHER</h3>
+                    <span class="card-subtitle">with up to</span>
+                    <div class="card-amount">₹1,000/- off*</div>
+                    <div class="card-logo-container">
+                      <img src="./ixigo.webp" alt="Ixigo Logo" class="card-logo ixigo-logo">
+                    </div>
+                    <span class="card-legal">*valid on train & flight bookings</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <button class="nav-btn next-btn" id="btn-next" aria-label="Next Privilege">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+
+        </div>
+      </section>
+    </div>
+
+    <!-- Tab 2: Video Chapter Hub -->
+    <div class="tab-content" id="tab-video-hub-content">
+      <section class="video-section">
+        <h2 class="section-title">Video Chapter Hub</h2>
+
+        <!-- 3D Video Carousel Main Container -->
+        <div class="video-carousel-container" id="video-carousel">
+          
+          <!-- Navigation Buttons -->
+          <button class="nav-btn prev-btn" id="video-btn-prev" aria-label="Previous Video">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+
+          <!-- Carousel viewport for 3D video layout -->
+          <div class="video-viewport">
+            <div class="video-track" id="video-track">
+
+              <!-- Video Card 1 -->
+              <div class="video-card" data-index="0" data-video-id="RJTCAL1DRro">
+                <div class="video-card-inner">
+                  <div class="video-thumbnail-wrapper">
+                    <img src="https://img.youtube.com/vi/RJTCAL1DRro/maxresdefault.jpg" alt="Web Dev Roadmap" class="video-thumbnail">
+                    <div class="play-overlay">
+                      <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                      </svg>
+                    </div>
+                  </div>
+                  <!-- Iframe container when active -->
+                  <div class="player-container" id="player-container-0"></div>
+                  <div class="video-title-bar">Web Development Roadmap</div>
+                </div>
+              </div>
+
+              <!-- Video Card 2 -->
+              <div class="video-card" data-index="1" data-video-id="jj_aUFX8SV8">
+                <div class="video-card-inner">
+                  <div class="video-thumbnail-wrapper">
+                    <img src="https://img.youtube.com/vi/jj_aUFX8SV8/maxresdefault.jpg" alt="Flexbox & Grid Layouts" class="video-thumbnail">
+                    <div class="play-overlay">
+                      <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="player-container" id="player-container-1"></div>
+                  <div class="video-title-bar">Flexbox & Grid CSS Guide</div>
+                </div>
+              </div>
+
+              <!-- Video Card 3 -->
+              <div class="video-card" data-index="2" data-video-id="xmmxkmVSiq0">
+                <div class="video-card-inner">
+                  <div class="video-thumbnail-wrapper">
+                    <img src="https://img.youtube.com/vi/xmmxkmVSiq0/maxresdefault.jpg" alt="JavaScript Deep Dive" class="video-thumbnail">
+                    <div class="play-overlay">
+                      <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="player-container" id="player-container-2"></div>
+                  <div class="video-title-bar">Modern JavaScript Deep Dive</div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <button class="nav-btn next-btn" id="video-btn-next" aria-label="Next Video">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+
+        </div>
+
+        <!-- Video Details and Chapter Panel -->
+        <div class="active-video-details">
+          <div class="video-details-info">
+            <h3 id="active-video-title">Web Development Roadmap</h3>
+            <p>Select any chapter below to immediately navigate to specific parts of this guide.</p>
+          </div>
+          <div class="chapters-container">
+            <div class="chapters-list" id="chapters-list-el">
+              <!-- Populated dynamically via JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Automated AI Chapter Generator -->
+        <div class="generator-card">
+          <div class="generator-header">
+            <div class="generator-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="gen-icon">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+              </svg>
+            </div>
+            <div class="generator-titles">
+              <h3 class="generator-title">AI Video Chapter Generator</h3>
+              <p class="generator-subtitle">Input any YouTube video link to automatically slice visual sections, establish chapters, and generate clean HTML/JS embed codes.</p>
+            </div>
+          </div>
+          <div class="generator-body">
+            <div class="generator-input-row">
+              <input type="text" id="youtube-url-input" class="generator-input" placeholder="e.g., https://www.youtube.com/watch?v=RJTCAL1DRro" aria-label="YouTube Link">
+              <button id="btn-generate-chapters" class="generator-submit-btn">Generate Chapters</button>
+            </div>
+            
+            <!-- Scanning Progress Visual Overlay -->
+            <div class="gen-progress-panel" id="scanner-wrapper" style="display: none;">
+              <div class="progress-laser"></div>
+              <div class="progress-bar-track">
+                <div class="progress-bar-fill" id="scanner-fill-el"></div>
+              </div>
+              <span class="progress-status-msg" id="scanner-log-text">Connecting to YouTube Stream API...</span>
+            </div>
+
+            <!-- Analysis Output results -->
+            <div class="gen-results-panel" id="generator-results-wrapper" style="display: none;">
+              <div class="gen-results-grid">
+                <!-- Chapters edit area -->
+                <div class="gen-results-chapters">
+                  <h4 class="results-panel-title">Detected Chapters</h4>
+                  <div class="results-chapters-list" id="generated-list-el">
+                    <!-- Populated dynamically via JS -->
+                  </div>
+                </div>
+                <!-- Code box export -->
+                <div class="gen-results-code">
+                  <div class="code-panel-top">
+                    <h4 class="results-panel-title">Embed & Seek Code</h4>
+                    <button class="btn-copy" id="btn-copy-code">Copy HTML Snippet</button>
+                  </div>
+                  <div class="code-container">
+                    <pre><code class="code-block" id="generated-code-el">&lt;!-- Code will render here --&gt;</code></pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Tab 3: Lead Video Player with Pop-up Form -->
+    <div class="tab-content" id="tab-lead-capture-content">
+      <section class="lead-player-section">
+        <h2 class="section-title">Interactive Lead Player</h2>
+        
+        <p class="section-subtitle-description">
+          Experience interactive lead generation embedded directly inside video playback. Play the video below; a premium frosted-glass lead capture form will pop up automatically after 6 seconds of watching.
+        </p>
+
+        <!-- Player & Chapter Sidebar Grid Layout -->
+        <div class="lead-player-grid">
+          
+          <!-- Left: Video Frame Container with overlays -->
+          <div class="lead-player-main">
+            <div class="lead-video-wrapper" id="lead-video-wrapper">
+              
+              <!-- Static Player Placeholder -->
+              <div class="lead-player-placeholder" id="lead-player-placeholder">
+                <div class="lead-thumbnail-wrapper" id="lead-thumb-wrap">
+                  <img src="https://img.youtube.com/vi/RJTCAL1DRro/maxresdefault.jpg" alt="Web Dev Roadmap" class="lead-thumbnail">
+                  <div class="play-overlay" id="lead-play-overlay-btn">
+                    <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor">
+                      <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                    </svg>
+                  </div>
+                </div>
+                <!-- YouTube API mounts the live iframe here -->
+                <div class="player-container" id="player-container-lead"></div>
+              </div>
+
+              <!-- Frosted-glass modal Form Overlay (initially hidden) -->
+              <div class="lead-form-overlay" id="lead-popup-form" style="display: none;">
+                <button class="lead-close-btn" id="btn-close-lead-form" aria-label="Close form">&times;</button>
+                
+                <!-- Main Form Body -->
+                <div class="lead-form-body" id="lead-form-content-wrap">
+                  <h3 class="form-overlay-title">Unlock Privilege Vouchers!</h3>
+                  <p class="form-overlay-subtitle">Provide your contact details to register and get your vouchers delivered directly to your inbox.</p>
+                  
+                  <form id="embed-lead-form" novalidate>
+                    <div class="form-input-group">
+                      <label for="lead-fullname" class="form-label">Full Name</label>
+                      <input type="text" id="lead-fullname" class="form-control" placeholder="e.g., John Doe" required>
+                      <span class="field-error-msg" id="error-lead-fullname"></span>
+                    </div>
+
+                    <div class="form-input-group">
+                      <label for="lead-email" class="form-label">Email Address</label>
+                      <input type="email" id="lead-email" class="form-control" placeholder="e.g., john@example.com" required>
+                      <span class="field-error-msg" id="error-lead-email"></span>
+                    </div>
+
+                    <div class="form-input-group">
+                      <label for="lead-phone" class="form-label">Contact Number</label>
+                      <input type="tel" id="lead-phone" class="form-control" placeholder="e.g., 9876543210" required>
+                      <span class="field-error-msg" id="error-lead-phone"></span>
+                    </div>
+
+                    <button type="submit" class="lead-form-submit-btn" id="btn-submit-lead-form">Register Now</button>
+                  </form>
+                </div>
+
+                <!-- Registration Success Overlay (initially hidden) -->
+                <div class="lead-success-body" id="lead-success-content-wrap" style="display: none;">
+                  <div class="success-checkmark-wrap">
+                    <svg class="success-checkmark-svg" viewBox="0 0 52 52">
+                      <circle class="success-checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+                      <path class="success-checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+                    </svg>
+                  </div>
+                  <h3 class="success-title">Successfully Registered!</h3>
+                  <p class="success-subtitle">Your credentials have been saved. Resuming video in <span id="success-countdown-el">3</span> seconds...</p>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Playback status & form timer badge -->
+            <div class="lead-player-status-bar">
+              <span class="timer-badge" id="form-timer-status-badge">Video paused. Click Play to start timer.</span>
+            </div>
+          </div>
+
+          <!-- Right: Sidebar Chapters Navigation -->
+          <div class="lead-player-sidebar">
+            <h3 class="sidebar-title">Roadmap Sections</h3>
+            <div class="lead-chapters-container">
+              <div class="chapters-list" id="lead-chapters-list-el">
+                <!-- Populated dynamically via JS -->
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- Dynamic Logic script -->
+  <script src="script.js"></script>
+</body>
+</html>

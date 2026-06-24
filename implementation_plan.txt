@@ -1,0 +1,76 @@
+# Implementation Plan - Elegant 3D Carousel & FAQ Component
+
+This document outlines the proposed design and implementation of a premium, responsive 3D cover flow carousel and a matching mock FAQ accordion component using pure HTML, CSS, and Vanilla JavaScript.
+
+## User Review Required
+
+> [!NOTE]
+> We will be utilizing the four logos provided in the workspace (`bookmyshow.webp`, `goibibo.webp`, `ixigo.webp`, `mmt.webp`) to create a set of four distinct privilege cards.
+
+> [!IMPORTANT]
+> The JSDoc comments in the JavaScript file will strictly follow the requested three-point format:
+> 1. Mention the use objective of the function
+> 2. What the function will do
+> 3. How the function is initialized
+
+## Proposed Changes
+
+We will create three files in the workspace:
+1. `index.html` - The structural markup for the "Exclusive Privileges" section and the mock FAQ component.
+2. `style.css` - Custom styling with design tokens, responsive typography, 3D Cover Flow layout, hover micro-animations, and FAQ styling.
+3. `script.js` - Pure JavaScript controlling the infinite carousel state, transitions, and the FAQ accordion accordion toggles.
+
+---
+
+### File Architecture
+
+#### [NEW] [index.html](file:///c:/Users/karti/OneDrive/Desktop/resume_project/assignment/index.html)
+- Section header "Exclusive Privileges" with elegant styling.
+- A 3D viewport container for the carousel.
+- Carousel track enclosing four distinct privilege cards (MakeMyTrip, BookMyShow, Goibibo, Ixigo).
+- Previous/Next navigation buttons positioned relative to the center card.
+- Mock FAQ component styled in matching orange/rust themes with a smooth accordion expand/collapse mechanism.
+
+#### [NEW] [style.css](file:///c:/Users/karti/OneDrive/Desktop/resume_project/assignment/style.css)
+- Custom typography importing Google Fonts ('Outfit' and 'Inter') for a premium feel.
+- Global layout tokens (colors: rust/orange `#d84e1b` or `#e0531c`, cream-beige background texture, off-white card backgrounds).
+- 3D container styling using `perspective: 1000px` and `transform-style: preserve-3d`.
+- Card positioning using custom CSS variables or state classes (`.prev`, `.active`, `.next`, `.hidden`).
+- Custom keyframe transitions and hover micro-animations (e.g. lift effects, arrow pulse effects).
+- Elegant FAQ styles with accordion panel heights transitioning smoothly.
+- Responsive breakpoints:
+  - **Desktop (>1024px)**: 3D perspective display of 3 cards, large spacing, arrows overlaid.
+  - **Tablet (768px-1023px)**: scaled-down cards with slightly narrower 3D translation.
+  - **Mobile (<768px)**: 1 prominent card, simplified flat translations or tight 3D spacing, arrows aligned to edges.
+
+#### [NEW] [script.js](file:///c:/Users/karti/OneDrive/Desktop/resume_project/assignment/script.js)
+- State management tracking the `currentIndex` of the carousel.
+- Carousel update function that computes the circular offset for each card and assigns coordinates, rotation angles (`rotateY`), scales, and `z-index`.
+- Navigation listeners for arrow clicks and drag/swipe gestures for mobile compatibility.
+- Auto-play and pause-on-hover logic for better interactivity.
+- Accordion toggle handler for the FAQ section.
+- Strict JSDoc comments for all functions containing:
+  - **Objective**
+  - **What it does**
+  - **Initialization**
+
+---
+
+## 3D Cover Flow Logic
+
+For $N$ cards (where $N=4$), we assign positions based on relative index offset $d = (i - \text{currentIndex}) \pmod N$. We normalize $d$ so that:
+- $d = 0$: Active card (centered, `scale(1.05)`, `translateZ(50px)`, `rotateY(0deg)`, high `z-index`).
+- $d = 1$ (or $1 - N$): Next card (shifted right, `scale(0.85)`, `translateZ(-50px)`, `rotateY(-25deg)`, lower `z-index`, semi-transparent).
+- $d = -1$ (or $N - 1$): Previous card (shifted left, `scale(0.85)`, `translateZ(-50px)`, `rotateY(25deg)`, lower `z-index`, semi-transparent).
+- Other values: Hidden card (scaled down to `scale(0.5)`, opacity `0`, centered or shifted far, zero pointer events).
+
+This ensures a fully fluid, infinite loop with beautiful CSS transitions.
+
+## Verification Plan
+
+### Manual Verification
+- Test clicking the next (`>`) and previous (`<`) arrows.
+- Confirm loop works infinitely from card 4 back to card 1, and vice versa.
+- Test responsiveness by resizing the browser window from $320\text{px}$ to $1920\text{px}$ and checking readability, alignment, and spacing.
+- Validate that the FAQ accordion expands and collapses smoothly on click.
+- Check visual fidelity against the provided screenshot (matching card design, title color, and FAQ layout).
